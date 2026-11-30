@@ -1,0 +1,17 @@
+{
+  "library_name": "Central AI Library",
+  "books": [
+    {
+      "title": "Python Crash Course",
+      "author": "Harish Pawar",
+      "isbn": "978-1718502703",
+      "available": true
+    },
+    {
+      "title": "Fluent Python",
+      "author": "Harshal pendor",
+      "isbn": "978-1492056355",
+      "available": true
+    }
+  ]
+}
